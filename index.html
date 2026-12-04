@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#245c41">
+  <title>Bio-Tools</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root { color-scheme: light; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, sans-serif;
+      color: #214634;
+      background:
+        radial-gradient(ellipse at 0% 0%, #d9efdf 0, transparent 50%),
+        radial-gradient(ellipse at 100% 100%, #e4edcf 0, transparent 55%),
+        #f3f8f1;
+    }
+
+    main {
+      max-width: 680px;
+      margin: auto;
+      padding: 48px 20px 36px;
+    }
+
+    .eyebrow {
+      margin: 0 0 16px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .14em;
+      color: #4b745b;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(32px, 7vw, 46px);
+      letter-spacing: -.045em;
+      line-height: 1.12;
+    }
+
+    .intro {
+      margin: 0 0 28px;
+      color: #536f5d;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    nav a {
+      display: block;
+      margin: 12px 0;
+      padding: 21px 23px;
+      border: 1px solid #d4e4d7;
+      border-left: 4px solid #398455;
+      border-radius: 15px;
+      background: #ffffff;
+      color: #285d3e;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.45;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+      box-shadow: 0 3px 0 #21463406;
+    }
+
+    nav a:focus-visible {
+      outline: 3px solid #398455;
+      outline-offset: 4px;
+    }
+
+    @media (hover: hover) {
+      nav a:hover {
+        background: #eaf5e8;
+        border-color: #8dbb95;
+        box-shadow: 0 5px 15px #2146340c;
+      }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      nav a {
+        transition: background .16s, border-color .16s, box-shadow .16s;
+      }
+    }
+
+    @media (max-width: 480px) {
+      main { padding: 32px 16px 24px; }
+      nav a { padding: 18px; font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Entdecken · Erforschen · Verstehen</p>
+    <h1>Bio-Tools</h1>
+    <p class="intro">Wähle aus, welches Tool du nutzen möchtest:</p>
+
+    <nav aria-label="Bio-Tools">
+      <!--
+        Neues Tool hinzufügen:
+        Eine Beispielzeile hier herauskopieren und unterhalb dieses
+        Kommentars einfügen. Ordnername und sichtbaren Namen anpassen.
+
+        <a href="./zellaufbau/">Zellaufbau erkunden →</a>
+        <a href="./genetik/">Genetik üben →</a>
+        <a href="./oekologie/">Ökologie entdecken →</a>
+      -->
+
+    </nav>
+  </main>
+</body>
+</html>
